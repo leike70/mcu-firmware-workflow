@@ -1,4 +1,3 @@
-__pycache__/
-*.pyc
-.DS_Store
-.venv/
+SKILL.md.bak-*
+*.bak
+*.bak-*
