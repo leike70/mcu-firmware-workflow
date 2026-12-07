@@ -38,3 +38,9 @@
 4. **同一套接口风格**：
 
    * 同类操作的命名、入参顺序、返回值、失败处理保持一致；动词统一 `xxx_Init` / `xxx_Update` / `xxx_Set` / `xxx_Reset`。
+
+## 附：为什么这么设计
+
+- 纯文字规则遵守率接近 0，结构化强制接近 100%——[The Compiler Gap](https://zenodo.org/records/19384855)
+- 外部详细清单通过率 10/10，泛泛自查 5/10——[Context Rot 研究](https://arxiv.org/html/2607.17937v2)
+- 常驻规则超过 ~150 行收益反转——[AuggieBench](https://github.com/deftai/directive/blob/master/content/docs/agent-docs.md)
